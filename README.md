@@ -1,2 +1,3 @@
 # criacaovm
 Laboratório de criação de uma VM, instalação do Web Server e liberação de porta para visualização da pagina de Boas Vindas
+Criação de VM de acordo com o material da Microsoft, incrível, conexão com a VM, instalação do Web Server para visualização da página de Boas Vindas, mas foi complicado pois o link para criação da VM no site da Microsoft não liberava o acesso, tive que criar junto com o Copilot uma regra dentro do NSG de uma porta 80 para visualizar a página. Foi muito interessante acessar uma vm que está a vários quilômetros de distância e com muitas informações. O acesso via RDP também é muito interessante, visto que é bem simples. Excelente laboratório.
